@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+weights/best_model.pth
+dataset/
+.env
